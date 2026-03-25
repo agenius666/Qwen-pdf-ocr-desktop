@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Local runtime / temp files
+*.log
+tmp/
+temp/
+
+# Secrets / local config
+.env
+.env.*
+api_key.json
+api_key*.json
+config.local.json
+*.secret.json
+
+# Generated export files
+output/
+exports/
+
+# Optional local OCR result files
+# Uncomment if you do not want to commit generated Excel outputs
+# *.xlsx
